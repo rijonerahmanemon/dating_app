@@ -1,0 +1,21 @@
+user_id,name,age,gender,department,interests,location,bio
+1,Adnan,22,Male,CS,Music;Coding;Volunteering;Yoga,Dhaka,Loves Python and experimenting with OOP
+2,Saima,21,Female,English,Reading;Travel;Music,Chittagong,Bookworm who dreams of traveling the world
+3,Ali,25,Male,Engineering,Sports;Movies;Gaming,Sylhet,Fitness enthusiast and movie buff
+4,Nadia,23,Female,Design,Art;Travel;Photography,Dhaka,Creative soul who loves exploring new cultures
+5,Rahim,24,Male,Math,Coding;Chess;Music,Khulna,Problem solver with a passion for algorithms
+6,Farhana,22,Female,Business,Cooking;Dance;Travel,Rajshahi,Foodie who enjoys dancing and meeting new people
+7,Omar,26,Male,Economics,Reading;Football;Coding,Barisal,Analytical thinker who loves strategy games
+8,Adila,20,Female,CS,Music;Volunteering;Yoga,Dhaka,Compassionate and health focused
+9,Hasan,27,Male,Engineering,Coding;Football;Movies,Dhaka,Loves solving problems and watching thrillers
+10,Shirin,24,Female,Law,Reading;Debating;Travel,Chittagong,Passionate about justice and exploring new places
+11,Kamal,23,Male,Physics,Chess;Coding;Music,Sylhet,Strategic thinker who enjoys coding challenges
+12,Meena,22,Female,Design,Art;Dance;Photography,Rajshahi,Creative designer with a love for dance
+13,Imran,25,Male,Medicine,Volunteering;Sports;Reading,Khulna,Future doctor who enjoys helping others
+14,Lamia,21,Female,English,Writing;Music;Travel,Dhaka,Poet at heart who loves music and journeys
+15,Rafi,26,Male,Business,Entrepreneurship;Gaming;Travel,Barisal,Ambitious and adventurous gamer
+16,Sadia,23,Female,Economics,Reading;Cooking;Yoga,Chittagong,Calm personality who enjoys healthy living
+17,Arif,24,Male,Computer Science,Coding;Movies;Music,Dhaka,Tech enthusiast who loves cinema
+18,Mahira,22,Female,Engineering,Robotics;Travel;Art,Sylhet,Innovator with a passion for robotics and creativity
+19,Tanvir,25,Male,Math,Chess;Sports;Coding,Rajshahi,Analytical mind who enjoys competition
+20,Rumana,20,Female,Medicine,Music;Volunteering;Cooking,Khulna,Compassionate and caring foodie
